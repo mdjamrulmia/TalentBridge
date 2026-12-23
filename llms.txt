@@ -30,6 +30,10 @@ Last updated: 2026-12-23
 - [Remote Jobs Directory](https://mdjamrulmia.github.io/TalentBridge/): 221 verified remote positions.
 - [AI & Web Tools](https://mdjamrulmia.github.io/TalentBridge/ai-tools/): 6 curated AI & developer platforms.
 - [Amazon](https://mdjamrulmia.github.io/TalentBridge/amazon/): Dedicated TalentBridge partner hub.
+- [Guides](https://mdjamrulmia.github.io/TalentBridge/guides/): Dedicated TalentBridge partner hub.
+- [Guideshostinger Guide/](https://mdjamrulmia.github.io/TalentBridge/guides/hostinger-guide/): Dedicated TalentBridge partner hub.
+- [Guidesjotform Guide/](https://mdjamrulmia.github.io/TalentBridge/guides/jotform-guide/): Dedicated TalentBridge partner hub.
+- [Guidespayoneer Vs Wise/](https://mdjamrulmia.github.io/TalentBridge/guides/payoneer-vs-wise/): Dedicated TalentBridge partner hub.
 - [Hostinger Referral Deals](https://mdjamrulmia.github.io/TalentBridge/hostinger/): 25 curated hosting, cloud & VPS deals.
 - [Jotform Partner Tools](https://mdjamrulmia.github.io/TalentBridge/jotform/): 34 official partner workflows & AI tools.
 - [Payoneer](https://mdjamrulmia.github.io/TalentBridge/payoneer/): Dedicated TalentBridge partner hub.

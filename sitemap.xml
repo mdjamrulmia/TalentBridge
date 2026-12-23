@@ -29,6 +29,42 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mdjamrulmia.github.io/TalentBridge/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/guides/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/guides/" />
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mdjamrulmia.github.io/TalentBridge/guides/hostinger-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/guides/hostinger-guide/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/guides/hostinger-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/guides/hostinger-guide/" />
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mdjamrulmia.github.io/TalentBridge/guides/jotform-guide/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/guides/jotform-guide/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/guides/jotform-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/guides/jotform-guide/" />
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mdjamrulmia.github.io/TalentBridge/guides/payoneer-vs-wise/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/guides/payoneer-vs-wise/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/guides/payoneer-vs-wise/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/guides/payoneer-vs-wise/" />
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mdjamrulmia.github.io/TalentBridge/hostinger/</loc>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/hostinger/" />
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/hostinger/" />
