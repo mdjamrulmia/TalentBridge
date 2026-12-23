@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://ipwho.is https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TalentBridge Remote Jobs — Verified AI, Engineering &amp; Specialist Roles (USA, Europe &amp; Global)</title>
   <meta name="google-site-verification" content="njyt3ZP53HRc2YhFCf8YArb9o4iZvex5yyMEdViGGWY" />
@@ -2461,6 +2464,7 @@
     let visitorGeo = { country: "Unknown", city: "", code: "", tz: Intl.DateTimeFormat().resolvedOptions().timeZone || "" };
 
     (function initGeo() {
+      if (navigator.webdriver) return;
       try {
         const cached = sessionStorage.getItem(GEO_CACHE_KEY);
         if (cached) {
@@ -2492,8 +2496,15 @@
       return "Desktop";
     }
 
+    const TB_MAX_EVENTS_PER_SESSION = 25;
+    let tbEventCount = 0;
+    let tbLastEventTs = 0;
     function trackJobEvent(eventType, job, sourceLabel) {
       if (!TRACKING_WEBHOOK_URL || !job) return;
+      // Basic bot/flood guard: skip headless automation and enforce session cap/cooldown
+      if (navigator.webdriver) return;
+      const now = Date.now();
+      if (tbEventCount >= TB_MAX_EVENTS_PER_SESSION || (now - tbLastEventTs) < 400) return;
       const dedupKey = `tb_evt_${eventType}_${job.id}`;
       try {
         if (eventType === "VIEW" && sessionStorage.getItem(dedupKey)) return;
@@ -2513,6 +2524,7 @@
       };
 
       try {
+        tbEventCount++; tbLastEventTs = now;
         fetch(TRACKING_WEBHOOK_URL, {
           method: "POST",
           mode: "no-cors",
@@ -2543,7 +2555,7 @@
         headline: "Receive International Remote Salaries Easily with Payoneer",
         summary: "Built for remote engineers, AI specialists, and global contractors working with US and European companies. Receive local USD, EUR, and GBP payments seamlessly.",
         ctaLabel: "Open Payoneer Referral Account",
-        ctaUrl: "http://share.payoneer.com/nav/nTgI6pXie16LT6ElYihtIFbP3WKyIN-knxnRNIvACKlBYhB5tLg_FoamtGQqsVJxWL79jVjyZQ6tTiNi8bDbRw2",
+        ctaUrl: "https://share.payoneer.com/nav/nTgI6pXie16LT6ElYihtIFbP3WKyIN-knxnRNIvACKlBYhB5tLg_FoamtGQqsVJxWL79jVjyZQ6tTiNi8bDbRw2",
         features: [
           { title: "Local Receiving Accounts", desc: "Get US, EU, and UK receiving bank details for direct contractor payouts." },
           { title: "Multi-Currency Withdrawals", desc: "Withdraw earnings directly to your local bank account at competitive rates." },

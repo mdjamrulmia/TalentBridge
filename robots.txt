@@ -1,13 +1,21 @@
-User-agent: *
-Allow: /
+# TalentBridge Remote Jobs — Search & AI Bot Policy
+# Allows legitimate search engines & AI search-discovery assistants (for citations),
+# while disallowing model-training crawlers and aggressive bulk scrapers.
 
-# Major Search & AI Discovery Crawlers
+# Conventional Search Engines
 User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Bravebot
+Allow: /
+
+# AI Search-Discovery & User-Triggered Retrieval (keeps citations active)
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -18,6 +26,60 @@ User-agent: PerplexityBot
 Allow: /
 
 User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Block AI Model-Training Crawlers
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+# Block Aggressive Bulk Scrapers / SEO Crawlers
+User-agent: Scrapy
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Default fallback
+User-agent: *
 Allow: /
 
 Sitemap: https://mdjamrulmia.github.io/TalentBridge/sitemap.xml

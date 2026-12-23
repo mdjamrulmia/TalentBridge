@@ -1,0 +1,4 @@
+Contact: https://github.com/mdjamrulmia/TalentBridge/issues
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en, bn
+Canonical: https://mdjamrulmia.github.io/TalentBridge/.well-known/security.txt
