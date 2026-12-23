@@ -2321,11 +2321,11 @@
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-lg);
-      padding: 18px 20px;
+      padding: 20px;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
+      justify-content: center;
+      gap: 14px;
       box-shadow: var(--shadow-xs);
     }
 
@@ -2433,14 +2433,25 @@
       margin-bottom: 5px;
     }
 
-    .ext-install-pill {
-      display: inline-block;
-      font-size: 10.5px;
+    .ext-mini-info .ext-install-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-size: 11.5px;
       font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 6px;
+      padding: 5px 10px;
+      border-radius: 7px;
       background: #047857;
       color: #FFFFFF;
+      margin-bottom: 0;
+      line-height: 1.2;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+
+    .ext-mini-item:hover .ext-install-pill {
+      background: #065F46;
     }
 
     @media (max-width: 980px) {
@@ -2670,7 +2681,7 @@
               <div class="ext-mini-info">
                 <strong>ProfileFlow</strong>
                 <span>1-click Chrome profile switcher &amp; 1-2-3 organizer</span>
-                <span class="ext-install-pill">Install Free &rarr;</span>
+                <span class="ext-install-pill">Add to Chrome &rarr;</span>
               </div>
             </a>
             <a href="https://chromewebstore.google.com/detail/hjmaiebljeiaehfkcbihbhpgokkmccgm" target="_blank" rel="noopener noreferrer" class="ext-mini-item">
@@ -2681,7 +2692,7 @@
               <div class="ext-mini-info">
                 <strong>LinkSweep</strong>
                 <span>Bulk delete Google linked apps with Safe-List</span>
-                <span class="ext-install-pill">Install Free &rarr;</span>
+                <span class="ext-install-pill">Add to Chrome &rarr;</span>
               </div>
             </a>
           </div>
