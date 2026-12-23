@@ -11,39 +11,57 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://mdjamrulmia.github.io/TalentBridge/ai-tools/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/ai-tools/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/ai-tools/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/ai-tools/" />
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mdjamrulmia.github.io/TalentBridge/amazon/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/amazon/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/amazon/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/amazon/" />
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mdjamrulmia.github.io/TalentBridge/hostinger/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/hostinger/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/hostinger/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/hostinger/" />
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mdjamrulmia.github.io/TalentBridge/jotform/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/jotform/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/jotform/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/jotform/" />
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mdjamrulmia.github.io/TalentBridge/ai-tools/</loc>
+    <loc>https://mdjamrulmia.github.io/TalentBridge/payoneer/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/payoneer/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/payoneer/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/payoneer/" />
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mdjamrulmia.github.io/TalentBridge/payoneer/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://mdjamrulmia.github.io/TalentBridge/wise/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/wise/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/wise/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/wise/" />
     <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mdjamrulmia.github.io/TalentBridge/amazon/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
