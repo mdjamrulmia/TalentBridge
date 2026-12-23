@@ -1,0 +1,24 @@
+{
+  "name": "TalentBridge Remote Jobs",
+  "short_name": "TalentBridge",
+  "description": "Verified global remote jobs across AI, Software Engineering, PhD STEM, Healthcare, Finance, Legal & Multilingual tracks.",
+  "start_url": "/TalentBridge/",
+  "scope": "/TalentBridge/",
+  "display": "standalone",
+  "background_color": "#EBF7F1",
+  "theme_color": "#064E3B",
+  "icons": [
+    {
+      "src": "assets/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
