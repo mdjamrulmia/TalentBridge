@@ -8,26 +8,26 @@ Last updated: 2026-12-23
 
 ## Live Job Dataset Summary
 
-- **Total verified active roles:** 221 unique global remote positions on TalentBridge
-- **Engagement types:** 87 Full-time, 131 Part-time, 3 Freelance
+- **Total verified active roles:** 230 unique global remote positions on TalentBridge
+- **Engagement types:** 90 Full-time, 136 Part-time, 4 Freelance
 - **Target regions:**
-  - Global Remote: 152 roles
-  - USA & North America: 48 roles
+  - Global Remote: 159 roles
+  - USA & North America: 50 roles
   - Europe & Global Remote: 20 roles
   - US, Canada & Europe: 1 roles
 
 ### Domains Covered
-- **Software & AI Engineering (79 roles)**
-- **AI Evaluation & Languages (55 roles)**
+- **Software & AI Engineering (80 roles)**
+- **AI Evaluation & Languages (58 roles)**
 - **Finance & Consulting (19 roles)**
+- **Creative, Media & Experts (18 roles)**
+- **Healthcare & Medical (17 roles)**
 - **Business & Operations (17 roles)**
-- **Creative, Media & Experts (16 roles)**
-- **Healthcare & Medical (14 roles)**
 - **PhD & STEM Research (11 roles)**
 - **Legal & Compliance (10 roles)**
 
 ## Key Pages
-- [Remote Jobs Directory](https://mdjamrulmia.github.io/TalentBridge/): 221 verified remote positions.
+- [Remote Jobs Directory](https://mdjamrulmia.github.io/TalentBridge/): 230 verified remote positions.
 - [AI & Web Tools](https://mdjamrulmia.github.io/TalentBridge/ai-tools/): 8 curated AI & developer platforms.
 - [Amazon](https://mdjamrulmia.github.io/TalentBridge/amazon/): Dedicated TalentBridge partner hub.
 - [Guides](https://mdjamrulmia.github.io/TalentBridge/guides/): Dedicated TalentBridge partner hub.
