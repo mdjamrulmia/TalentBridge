@@ -30,6 +30,7 @@ Last updated: 2026-12-23
 - [Remote Jobs Directory](https://mdjamrulmia.github.io/TalentBridge/): 230 verified remote positions.
 - [AI & Web Tools](https://mdjamrulmia.github.io/TalentBridge/ai-tools/): 8 curated AI & developer platforms.
 - [Amazon](https://mdjamrulmia.github.io/TalentBridge/amazon/): Dedicated TalentBridge partner hub.
+- [Blog](https://mdjamrulmia.github.io/TalentBridge/blog/): Dedicated TalentBridge partner hub.
 - [Guides](https://mdjamrulmia.github.io/TalentBridge/guides/): Dedicated TalentBridge partner hub.
 - [Guideschrome Extensions Guide/](https://mdjamrulmia.github.io/TalentBridge/guides/chrome-extensions-guide/): Dedicated TalentBridge partner hub.
 - [Guideshostinger Guide/](https://mdjamrulmia.github.io/TalentBridge/guides/hostinger-guide/): Dedicated TalentBridge partner hub.

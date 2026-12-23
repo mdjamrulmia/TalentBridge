@@ -29,6 +29,15 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://mdjamrulmia.github.io/TalentBridge/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/blog/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/blog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mdjamrulmia.github.io/TalentBridge/blog/" />
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mdjamrulmia.github.io/TalentBridge/guides/</loc>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mdjamrulmia.github.io/TalentBridge/guides/" />
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://mdjamrulmia.github.io/TalentBridge/guides/" />

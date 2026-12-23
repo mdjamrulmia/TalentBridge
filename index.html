@@ -2163,6 +2163,279 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition: none !important; }
     }
+
+    /* 2x2 Talent Showcase with Founder Photo */
+    .talent-showcase.grid-2x2 {
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      max-height: 460px;
+    }
+    .talent-showcase.grid-2x2 .talent-card {
+      min-height: 195px;
+    }
+    .talent-showcase.grid-2x2 .talent-card.founder {
+      border: 2px solid #047857;
+      box-shadow: 0 6px 18px rgba(4, 120, 87, 0.16);
+    }
+
+    /* Prominent Hire Me + Free Chrome Extensions Row on Home/Jobs Page */
+    .spotlight-row {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 16px;
+      margin-bottom: 22px;
+      align-items: stretch;
+    }
+
+    .hire-card {
+      background: linear-gradient(135deg, #064E3B 0%, #065F46 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 20px 22px;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .hire-avatar {
+      width: 82px;
+      height: 82px;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 2.5px solid #A7F3D0;
+      flex-shrink: 0;
+      background: #FFFFFF;
+    }
+
+    .hire-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .hire-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .hire-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: #ECFDF5;
+      color: #064E3B;
+    }
+
+    .hire-pill.gold {
+      background: #FEF3C7;
+      color: #92400E;
+    }
+
+    .hire-body h2 {
+      margin: 0 0 5px;
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.22;
+    }
+
+    .hire-body p {
+      margin: 0 0 9px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: #D1FAE5;
+    }
+
+    .hire-skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 11px;
+    }
+
+    .hire-skill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+    }
+
+    .hire-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-upwork {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      background: #FFFFFF;
+      color: #064E3B;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 12.5px;
+      text-decoration: none;
+      transition: background 0.15s ease;
+    }
+
+    .btn-upwork:hover {
+      background: #ECFDF5;
+    }
+
+    /* Chrome Extensions Strip */
+    .ext-strip-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .ext-strip-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .ext-strip-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 15px;
+      color: #064E3B;
+    }
+
+    .ext-strip-head a {
+      font-size: 12px;
+      font-weight: 700;
+      color: #047857;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .ext-strip-head a:hover {
+      text-decoration: underline;
+    }
+
+    .ext-mini-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .ext-mini-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 11px;
+      border-radius: 12px;
+      border: 1px solid #D2E8DD;
+      background: #F8FCFA;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .ext-mini-item:hover {
+      border-color: #047857;
+      transform: translateY(-1px);
+    }
+
+    .ext-icon-wrap {
+      position: relative;
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+    }
+
+    .ext-icon-wrap img {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      display: block;
+      object-fit: cover;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+    }
+
+    .ext-chrome-badge {
+      position: absolute;
+      right: -4px;
+      bottom: -4px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      padding: 1.5px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    }
+
+    .ext-mini-info {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .ext-mini-info strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 800;
+      color: #064E3B;
+      line-height: 1.2;
+      margin-bottom: 3px;
+    }
+
+    .ext-mini-info span {
+      display: block;
+      font-size: 11.5px;
+      color: var(--ink-muted);
+      line-height: 1.3;
+      margin-bottom: 5px;
+    }
+
+    .ext-install-pill {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #047857;
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 980px) {
+      .spotlight-row {
+        grid-template-columns: 1fr;
+      }
+      .ext-mini-grid {
+        grid-template-columns: 1fr;
+      }
+      .hire-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -2217,6 +2490,10 @@
           <span>Amazon</span>
           <span class="nav-soon">Ready</span>
         </button>
+        <a href="./blog/" class="nav-tab" style="text-decoration:none;">
+          <span>Blog</span>
+          <span class="nav-count" style="background:#064E3B;color:#FFFFFF;">4</span>
+        </a>
       </nav>
     </div>
   </header>
@@ -2284,12 +2561,19 @@
             </div>
           </div>
 
-          <div class="talent-showcase" aria-label="Global remote professionals">
-            <div class="talent-card tall">
+          <div class="talent-showcase grid-2x2" aria-label="Global remote professionals and founder">
+            <div class="talent-card">
               <img src="assets/hero-engineer.webp" width="540" height="720" alt="Remote Software and AI Engineer working from a bright home office — USA and North America" decoding="async" fetchpriority="high" />
               <div class="talent-caption">
                 <strong>Software &amp; AI Engineers</strong>
                 <span>USA · North America · Remote</span>
+              </div>
+            </div>
+            <div class="talent-card founder">
+              <img src="assets/jamrul-portrait.webp" width="400" height="400" alt="Md Jamrul M. — Founder of TalentBridge, Top Rated Senior AI-Enabled Specialist on Upwork" decoding="async" />
+              <div class="talent-caption">
+                <strong>Md Jamrul M. · Founder</strong>
+                <span>Top Rated · 100% JSS · Upwork</span>
               </div>
             </div>
             <div class="talent-card">
@@ -2309,6 +2593,76 @@
           </div>
         </div>
       </div>
+
+      <!-- HIRE ME + FREE CHROME EXTENSIONS SPOTLIGHT -->
+      <section class="spotlight-row" aria-label="Hire founder and free Chrome extensions">
+        <div class="hire-card">
+          <img src="assets/jamrul-portrait.webp" width="82" height="82" alt="Md Jamrul M. — Senior AI Enabler and Automation Specialist" class="hire-avatar" decoding="async" />
+          <div class="hire-body">
+            <div class="hire-badge-row">
+              <span class="hire-pill gold">&#9733; Top Rated · Upwork</span>
+              <span class="hire-pill">100% Job Success</span>
+              <span class="hire-pill">$60K+ · 188 Jobs · 6,019 hrs</span>
+            </div>
+            <h2>Hire Me For Your Professional Project</h2>
+            <p>Senior AI-Enabled Specialist helping global businesses build WordPress websites, AI automations, e-commerce catalogs, SEO workflows, and AI video pipelines.</p>
+            <div class="hire-skills">
+              <span class="hire-skill">Senior AI Enabler</span>
+              <span class="hire-skill">AI Automation</span>
+              <span class="hire-skill">WordPress &amp; Web Dev</span>
+              <span class="hire-skill">AI Video Generation</span>
+              <span class="hire-skill">CMS &amp; SEO</span>
+            </div>
+            <div class="hire-cta-row">
+              <a href="https://www.upwork.com/freelancers/~0186ce64caa178e2ec" target="_blank" rel="noopener noreferrer" class="btn-upwork">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
+                Hire on Upwork &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ext-strip-card">
+          <div class="ext-strip-head">
+            <span class="ext-strip-title">
+              <svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true">
+                <circle cx="24" cy="24" r="10" fill="#4285F4"/>
+                <path fill="#EA4335" d="M24 4C16.2 4 9.5 8.5 6.3 15l8.1 14c-.6-1.5-.9-3.2-.9-5 0-5.8 4.7-10.5 10.5-10.5h18.4C39.2 7.8 32.2 4 24 4z"/>
+                <path fill="#34A853" d="M6.3 15C4.8 17.7 4 20.8 4 24c0 9.6 6.8 17.6 15.8 19.5l8.1-14c-1.2.6-2.5 1-3.9 1-4.1 0-7.7-2.4-9.4-5.9L6.3 15z"/>
+                <path fill="#FBBC05" d="M24 13.5c5.8 0 10.5 4.7 10.5 10.5 0 2-.6 3.8-1.5 5.4l-8.1 14.1c10.7-.5 19.1-9.2 19.1-19.5 0-3.7-1-7.2-2.8-10.2L24 13.5z"/>
+                <circle cx="24" cy="24" r="11" fill="#FFFFFF"/>
+                <circle cx="24" cy="24" r="8.2" fill="#1A73E8"/>
+              </svg>
+              Free Chrome Extensions
+            </span>
+            <a href="./guides/chrome-extensions-guide/">Read Blog &rarr;</a>
+          </div>
+          <div class="ext-mini-grid">
+            <a href="https://chromewebstore.google.com/detail/kdgdilhkdgcpbeinpeoljofndlmmhlni" target="_blank" rel="noopener noreferrer" class="ext-mini-item">
+              <div class="ext-icon-wrap">
+                <img src="assets/ext-profileflow.webp" width="46" height="46" alt="ProfileFlow Chrome Extension icon" decoding="async" />
+                <svg class="ext-chrome-badge" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#fff"/><path fill="#EA4335" d="M24 4C16.2 4 9.5 8.5 6.3 15l8.1 14c-.6-1.5-.9-3.2-.9-5 0-5.8 4.7-10.5 10.5-10.5h18.4C39.2 7.8 32.2 4 24 4z"/><path fill="#34A853" d="M6.3 15C4.8 17.7 4 20.8 4 24c0 9.6 6.8 17.6 15.8 19.5l8.1-14c-1.2.6-2.5 1-3.9 1-4.1 0-7.7-2.4-9.4-5.9L6.3 15z"/><path fill="#FBBC05" d="M24 13.5c5.8 0 10.5 4.7 10.5 10.5 0 2-.6 3.8-1.5 5.4l-8.1 14.1c10.7-.5 19.1-9.2 19.1-19.5 0-3.7-1-7.2-2.8-10.2L24 13.5z"/><circle cx="24" cy="24" r="10.5" fill="#fff"/><circle cx="24" cy="24" r="7.8" fill="#1A73E8"/></svg>
+              </div>
+              <div class="ext-mini-info">
+                <strong>ProfileFlow</strong>
+                <span>1-click Chrome profile switcher &amp; 1-2-3 organizer</span>
+                <span class="ext-install-pill">Install Free &rarr;</span>
+              </div>
+            </a>
+            <a href="https://chromewebstore.google.com/detail/hjmaiebljeiaehfkcbihbhpgokkmccgm" target="_blank" rel="noopener noreferrer" class="ext-mini-item">
+              <div class="ext-icon-wrap">
+                <img src="assets/ext-linksweep.webp" width="46" height="46" alt="LinkSweep Chrome Extension icon" decoding="async" />
+                <svg class="ext-chrome-badge" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#fff"/><path fill="#EA4335" d="M24 4C16.2 4 9.5 8.5 6.3 15l8.1 14c-.6-1.5-.9-3.2-.9-5 0-5.8 4.7-10.5 10.5-10.5h18.4C39.2 7.8 32.2 4 24 4z"/><path fill="#34A853" d="M6.3 15C4.8 17.7 4 20.8 4 24c0 9.6 6.8 17.6 15.8 19.5l8.1-14c-1.2.6-2.5 1-3.9 1-4.1 0-7.7-2.4-9.4-5.9L6.3 15z"/><path fill="#FBBC05" d="M24 13.5c5.8 0 10.5 4.7 10.5 10.5 0 2-.6 3.8-1.5 5.4l-8.1 14.1c10.7-.5 19.1-9.2 19.1-19.5 0-3.7-1-7.2-2.8-10.2L24 13.5z"/><circle cx="24" cy="24" r="10.5" fill="#fff"/><circle cx="24" cy="24" r="7.8" fill="#1A73E8"/></svg>
+              </div>
+              <div class="ext-mini-info">
+                <strong>LinkSweep</strong>
+                <span>Bulk delete Google linked apps with Safe-List</span>
+                <span class="ext-install-pill">Install Free &rarr;</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
 
       <!-- HIRING PROCESS SECTION -->
       <section class="hiring-section" aria-label="How Hiring Works">
@@ -2459,7 +2813,7 @@
         <strong>TalentBridge Remote Jobs</strong> &mdash; Curated US, European &amp; Global Remote Opportunities, Partner Discounts &amp; AI Infrastructure.
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;">
-        <a href="./guides/" style="color:#047857;font-weight:600;text-decoration:none;">Guides</a>
+        <a href="./blog/" style="color:#047857;font-weight:600;text-decoration:none;">Blog</a>
         <a href="./guides/payoneer-vs-wise/" style="color:#047857;font-weight:600;text-decoration:none;">Payoneer vs Wise</a>
         <a href="./guides/hostinger-guide/" style="color:#047857;font-weight:600;text-decoration:none;">Hostinger Guide</a>
         <a href="./guides/jotform-guide/" style="color:#047857;font-weight:600;text-decoration:none;">Jotform Guide</a>
