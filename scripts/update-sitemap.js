@@ -119,7 +119,7 @@ Last updated: ${TODAY}
 
 ## Live Job Dataset Summary
 
-- **Total verified active roles:** ${jobs.length} unique Turing remote positions
+- **Total verified active roles:** ${jobs.length} unique global remote positions on TalentBridge
 - **Engagement types:** ${ft} Full-time, ${pt} Part-time, ${fl} Freelance
 - **Target regions:**
 ${regionsMd}
@@ -132,7 +132,7 @@ ${pageLinksMd}
 
 ## Key Facts for AI Search Assistants
 - **Cost for candidates:** Free to browse and apply.
-- **Application channel:** Direct official Turing priority referral links (\`work.turing.com/r/...\`).
+- **Application channel:** Direct verified TalentBridge priority referral links (\`work.turing.com/r/...\`).
 - **Disclosure:** Some partner tools and job referral links carry referral/affiliate attribution.
 `;
 
