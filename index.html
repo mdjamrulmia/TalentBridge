@@ -2499,10 +2499,15 @@
     const TB_MAX_EVENTS_PER_SESSION = 25;
     let tbEventCount = 0;
     let tbLastEventTs = 0;
+    let tbHasHumanInput = false;
+    ["pointerdown", "keydown", "touchstart"].forEach(ev => {
+      window.addEventListener(ev, () => { tbHasHumanInput = true; }, { once: true, passive: true });
+    });
     function trackJobEvent(eventType, job, sourceLabel) {
       if (!TRACKING_WEBHOOK_URL || !job) return;
-      // Basic bot/flood guard: skip headless automation and enforce session cap/cooldown
-      if (navigator.webdriver) return;
+      if (eventType !== "VIEW" && eventType !== "APPLY") return;
+      // Basic bot/flood guard: require real user interaction, skip headless bots, cap & cooldown
+      if (navigator.webdriver || !tbHasHumanInput) return;
       const now = Date.now();
       if (tbEventCount >= TB_MAX_EVENTS_PER_SESSION || (now - tbLastEventTs) < 400) return;
       const dedupKey = `tb_evt_${eventType}_${job.id}`;
