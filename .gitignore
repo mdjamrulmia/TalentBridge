@@ -1,0 +1,5 @@
+# Local OS and raw working spreadsheets (not published to GitHub Pages)
+.DS_Store
+*.xlsx
+turing_referral_jobs.csv
+Jotform Asset/

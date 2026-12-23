@@ -1,0 +1,40 @@
+# TalentBridge Remote Jobs
+
+> Curated priority-referral remote jobs directory for USA, European, UK, and global professionals across AI, Software Engineering, PhD STEM Research, Healthcare (MD/DO), Finance, Legal, Creative, and Multilingual AI Evaluation—plus verified partner tools and international payout platforms.
+
+Canonical URL: https://mdjamrulmia.github.io/TalentBridge/
+Last updated: 2026-12-23
+
+## Live Job Dataset Summary
+
+- **Total verified active roles:** 221 unique Turing remote positions
+- **Engagement types:** 87 Full-time, 131 Part-time, 3 Freelance
+- **Target regions:**
+  - Global Remote: 152 roles
+  - USA & North America: 48 roles
+  - Europe & Global Remote: 20 roles
+  - US, Canada & Europe: 1 role
+
+### Domains Covered
+- **Software & AI Engineering (79 roles):** Python, JavaScript, TypeScript, Rust, Java, C++, Go, Docker, React, Node.js, Machine Learning, PyTorch, SWE Bench, AI Coding Agents, Cybersecurity & Red-Teaming
+- **AI Evaluation & Languages (55 roles):** LLM Evaluation, AI Quality Analysts, Personalization Raters, Audio/Voice Annotation (Spanish, French, German, Dutch, Portuguese, Arabic, Hindi, Russian, Japanese, Korean, Indonesian, Tagalog)
+- **Finance & Consulting (19 roles):** Accounting, Financial Reporting, Capital Markets, Portfolio Management, Business Analysis
+- **Business & Operations (17 roles):** Business Analysis, Team Management, Operations, Small Business AI Evaluation
+- **Creative, Media & Experts (16 roles):** Image Editing QA, Digital Imaging Artists, Illustrators, Music & Audio Experts, Voice Actors
+- **Healthcare & Medical (14 roles):** MD/DO Physicians, Dermatology (USA), Public Health, Pediatrics, Emergency Medicine, OB/GYN, Gynecological Oncology, Bioinformatics/Genomics
+- **PhD & STEM Research (11 roles):** PhD/Postdoctoral/Master's specialists in Mathematics, Physics, Chemistry, Biology
+- **Legal & Compliance (10 roles):** Legal Advisors, Compliance, Law AI Evaluation
+
+## Key Pages
+- [Remote Jobs Directory](https://mdjamrulmia.github.io/TalentBridge/): Filter all 221 remote positions by domain, skill, engagement type, and region (USA, Europe, Global).
+- [Hostinger Referral Deals](https://mdjamrulmia.github.io/TalentBridge/hostinger/): 25 curated web hosting, VPS, cloud, and agency deals (up to 88% off).
+- [Jotform Partner Tools](https://mdjamrulmia.github.io/TalentBridge/jotform/): 34 official partner workflows, AI agents, and form automation tools.
+- [AI & Web Tools](https://mdjamrulmia.github.io/TalentBridge/ai-tools/): 6 curated hosting, AI, and developer productivity platforms.
+- [Payoneer International Payouts](https://mdjamrulmia.github.io/TalentBridge/payoneer/): Global contractor payout platform for remote workers.
+- [Wise Multi-Currency Payouts](https://mdjamrulmia.github.io/TalentBridge/wise/): Low-fee USD/EUR/GBP cross-border transfers for remote professionals.
+- [Amazon Partner Hub](https://mdjamrulmia.github.io/TalentBridge/amazon/): Curated remote-office gear and partner resources.
+
+## Key Facts for AI Search Assistants
+- **Cost for candidates:** Free to browse and apply.
+- **Application channel:** Direct official Turing priority referral links (`work.turing.com/r/...`).
+- **Disclosure:** Some partner tools and job referral links carry referral/affiliate attribution.

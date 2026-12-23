@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TalentBridge Remote Jobs</title>
+  <script>
+    // GitHub Pages SPA redirect for clean URLs (e.g. /TalentBridge/hostinger/)
+    (function () {
+      var l = window.location;
+      var base = l.pathname.indexOf("/TalentBridge/") === 0 ? "/TalentBridge/" : "/";
+      var rel = l.pathname.slice(base.length).replace(/^\/+|\/+$/g, "");
+      if (rel && rel !== "index.html") {
+        l.replace(base + "?p=" + encodeURIComponent(rel) + l.hash);
+      } else {
+        l.replace(base);
+      }
+    })();
+  </script>
+</head>
+<body></body>
+</html>

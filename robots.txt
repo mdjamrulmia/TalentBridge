@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Major Search & AI Discovery Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://mdjamrulmia.github.io/TalentBridge/sitemap.xml
