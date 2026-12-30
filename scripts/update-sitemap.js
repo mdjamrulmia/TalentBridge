@@ -41,15 +41,12 @@ const pages = findPages(ROOT).sort((a, b) => {
   return a.localeCompare(b);
 });
 
-// 2. Build sitemap.xml
+// 2. Build ultra-clean, standard Sitemaps 0.9 XML (no redundant same-URL xhtml:link tags)
 const urlBlocks = pages.map(slug => {
   const loc = `${BASE_URL}/${slug}`;
   const { priority, changefreq } = getPriority(slug);
-  const hreflang = slug === ''
-    ? `\n    <xhtml:link rel="alternate" hreflang="en-US" href="${loc}" />\n    <xhtml:link rel="alternate" hreflang="en-GB" href="${loc}" />\n    <xhtml:link rel="alternate" hreflang="x-default" href="${loc}" />`
-    : `\n    <xhtml:link rel="alternate" hreflang="en-US" href="${loc}" />\n    <xhtml:link rel="alternate" hreflang="en-GB" href="${loc}" />\n    <xhtml:link rel="alternate" hreflang="x-default" href="${loc}" />`;
   return `  <url>
-    <loc>${loc}</loc>${hreflang}
+    <loc>${loc}</loc>
     <lastmod>${TODAY}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
@@ -57,8 +54,7 @@ const urlBlocks = pages.map(slug => {
 });
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urlBlocks.join('\n')}
 </urlset>
 `;
