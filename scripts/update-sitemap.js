@@ -68,6 +68,17 @@ if (oldSitemap !== sitemapXml) {
   console.log(`UNCHANGED: sitemap.xml (${pages.length} URLs)`);
 }
 
+// 2b. Also generate plain-text sitemap.txt (officially supported by Google, zero XML parsing issues)
+const sitemapTxt = pages.map(slug => `${BASE_URL}/${slug}`).join('\n') + '\n';
+const sitemapTxtPath = path.join(ROOT, 'sitemap.txt');
+const oldSitemapTxt = fs.existsSync(sitemapTxtPath) ? fs.readFileSync(sitemapTxtPath, 'utf8') : '';
+if (oldSitemapTxt !== sitemapTxt) {
+  fs.writeFileSync(sitemapTxtPath, sitemapTxt, 'utf8');
+  console.log(`UPDATED: sitemap.txt (${pages.length} URLs)`);
+} else {
+  console.log(`UNCHANGED: sitemap.txt (${pages.length} URLs)`);
+}
+
 // 3. Also refresh live dataset summary in llms.txt from index.html
 const indexPath = path.join(ROOT, 'index.html');
 if (fs.existsSync(indexPath)) {

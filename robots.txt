@@ -83,3 +83,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mdjamrulmia.github.io/TalentBridge/sitemap.xml
+Sitemap: https://mdjamrulmia.github.io/TalentBridge/sitemap.txt
