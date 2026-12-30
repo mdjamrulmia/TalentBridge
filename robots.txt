@@ -82,5 +82,5 @@ Disallow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://mdjamrulmia.github.io/TalentBridge/sitemap.xml
-Sitemap: https://mdjamrulmia.github.io/TalentBridge/sitemap.txt
+Sitemap: https://talentbridge.infinicoredataworks.com/sitemap.xml
+Sitemap: https://talentbridge.infinicoredataworks.com/sitemap.txt

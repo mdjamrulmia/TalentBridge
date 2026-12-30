@@ -9,7 +9,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const BASE_URL = 'https://mdjamrulmia.github.io/TalentBridge';
+const BASE_URL = 'https://talentbridge.infinicoredataworks.com';
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const EXCLUDED_DIRS = new Set(['.git', '.github', 'node_modules', 'scripts', 'assets', 'Jotform Asset']);

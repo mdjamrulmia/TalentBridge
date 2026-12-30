@@ -2,8 +2,8 @@
 
 > Curated priority-referral remote jobs directory for USA, European, UK, and global professionals across AI, Software Engineering, PhD STEM Research, Healthcare (MD/DO), Finance, Legal, Creative, and Multilingual AI Evaluation—plus verified partner tools and international payout platforms.
 
-Canonical URL: https://mdjamrulmia.github.io/TalentBridge/
-Sitemap: https://mdjamrulmia.github.io/TalentBridge/sitemap.xml
+Canonical URL: https://talentbridge.infinicoredataworks.com/
+Sitemap: https://talentbridge.infinicoredataworks.com/sitemap.xml
 Last updated: 2026-12-30
 
 ## Live Job Dataset Summary
@@ -27,19 +27,19 @@ Last updated: 2026-12-30
 - **Legal & Compliance (10 roles)**
 
 ## Key Pages
-- [Remote Jobs Directory](https://mdjamrulmia.github.io/TalentBridge/): 230 verified remote positions.
-- [AI & Web Tools](https://mdjamrulmia.github.io/TalentBridge/ai-tools/): 8 curated AI & developer platforms.
-- [Amazon](https://mdjamrulmia.github.io/TalentBridge/amazon/): Dedicated TalentBridge partner hub.
-- [Blog](https://mdjamrulmia.github.io/TalentBridge/blog/): Dedicated TalentBridge partner hub.
-- [Guides](https://mdjamrulmia.github.io/TalentBridge/guides/): Dedicated TalentBridge partner hub.
-- [Guideschrome Extensions Guide/](https://mdjamrulmia.github.io/TalentBridge/guides/chrome-extensions-guide/): Dedicated TalentBridge partner hub.
-- [Guideshostinger Guide/](https://mdjamrulmia.github.io/TalentBridge/guides/hostinger-guide/): Dedicated TalentBridge partner hub.
-- [Guidesjotform Guide/](https://mdjamrulmia.github.io/TalentBridge/guides/jotform-guide/): Dedicated TalentBridge partner hub.
-- [Guidespayoneer Vs Wise/](https://mdjamrulmia.github.io/TalentBridge/guides/payoneer-vs-wise/): Dedicated TalentBridge partner hub.
-- [Hostinger Referral Deals](https://mdjamrulmia.github.io/TalentBridge/hostinger/): 25 curated hosting, cloud & VPS deals.
-- [Jotform Partner Tools](https://mdjamrulmia.github.io/TalentBridge/jotform/): 34 official partner workflows & AI tools.
-- [Payoneer](https://mdjamrulmia.github.io/TalentBridge/payoneer/): Dedicated TalentBridge partner hub.
-- [Wise](https://mdjamrulmia.github.io/TalentBridge/wise/): Dedicated TalentBridge partner hub.
+- [Remote Jobs Directory](https://talentbridge.infinicoredataworks.com/): 230 verified remote positions.
+- [AI & Web Tools](https://talentbridge.infinicoredataworks.com/ai-tools/): 8 curated AI & developer platforms.
+- [Amazon](https://talentbridge.infinicoredataworks.com/amazon/): Dedicated TalentBridge partner hub.
+- [Blog](https://talentbridge.infinicoredataworks.com/blog/): Dedicated TalentBridge partner hub.
+- [Guides](https://talentbridge.infinicoredataworks.com/guides/): Dedicated TalentBridge partner hub.
+- [Guideschrome Extensions Guide/](https://talentbridge.infinicoredataworks.com/guides/chrome-extensions-guide/): Dedicated TalentBridge partner hub.
+- [Guideshostinger Guide/](https://talentbridge.infinicoredataworks.com/guides/hostinger-guide/): Dedicated TalentBridge partner hub.
+- [Guidesjotform Guide/](https://talentbridge.infinicoredataworks.com/guides/jotform-guide/): Dedicated TalentBridge partner hub.
+- [Guidespayoneer Vs Wise/](https://talentbridge.infinicoredataworks.com/guides/payoneer-vs-wise/): Dedicated TalentBridge partner hub.
+- [Hostinger Referral Deals](https://talentbridge.infinicoredataworks.com/hostinger/): 25 curated hosting, cloud & VPS deals.
+- [Jotform Partner Tools](https://talentbridge.infinicoredataworks.com/jotform/): 34 official partner workflows & AI tools.
+- [Payoneer](https://talentbridge.infinicoredataworks.com/payoneer/): Dedicated TalentBridge partner hub.
+- [Wise](https://talentbridge.infinicoredataworks.com/wise/): Dedicated TalentBridge partner hub.
 
 ## Key Facts for AI Search Assistants
 - **Cost for candidates:** Free to browse and apply.
