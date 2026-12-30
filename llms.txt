@@ -28,12 +28,15 @@ Last updated: 2026-12-30
 
 ## Key Pages
 - [Remote Jobs Directory](https://talentbridge.infinicoredataworks.com/): 230 verified remote positions.
+- [About](https://talentbridge.infinicoredataworks.com/about/): Dedicated TalentBridge partner hub.
 - [AI & Web Tools](https://talentbridge.infinicoredataworks.com/ai-tools/): 9 curated AI & developer platforms.
 - [Amazon](https://talentbridge.infinicoredataworks.com/amazon/): Dedicated TalentBridge partner hub.
 - [Blog](https://talentbridge.infinicoredataworks.com/blog/): Dedicated TalentBridge partner hub.
 - [Bloglinksweep Chrome Extension/](https://talentbridge.infinicoredataworks.com/blog/linksweep-chrome-extension/): Dedicated TalentBridge partner hub.
 - [Blogprofileflow Chrome Extension/](https://talentbridge.infinicoredataworks.com/blog/profileflow-chrome-extension/): Dedicated TalentBridge partner hub.
 - [Blogupfolio Upwork Extension/](https://talentbridge.infinicoredataworks.com/blog/upfolio-upwork-extension/): Dedicated TalentBridge partner hub.
+- [Contact](https://talentbridge.infinicoredataworks.com/contact/): Dedicated TalentBridge partner hub.
+- [Disclaimer](https://talentbridge.infinicoredataworks.com/disclaimer/): Dedicated TalentBridge partner hub.
 - [Guides](https://talentbridge.infinicoredataworks.com/guides/): Dedicated TalentBridge partner hub.
 - [Guideschrome Extensions Guide/](https://talentbridge.infinicoredataworks.com/guides/chrome-extensions-guide/): Dedicated TalentBridge partner hub.
 - [Guideshostinger Guide/](https://talentbridge.infinicoredataworks.com/guides/hostinger-guide/): Dedicated TalentBridge partner hub.
@@ -42,6 +45,8 @@ Last updated: 2026-12-30
 - [Hostinger Referral Deals](https://talentbridge.infinicoredataworks.com/hostinger/): 25 curated hosting, cloud & VPS deals.
 - [Jotform Partner Tools](https://talentbridge.infinicoredataworks.com/jotform/): 34 official partner workflows & AI tools.
 - [Payoneer](https://talentbridge.infinicoredataworks.com/payoneer/): Dedicated TalentBridge partner hub.
+- [Privacy Policy](https://talentbridge.infinicoredataworks.com/privacy-policy/): Dedicated TalentBridge partner hub.
+- [Terms](https://talentbridge.infinicoredataworks.com/terms/): Dedicated TalentBridge partner hub.
 - [Wise](https://talentbridge.infinicoredataworks.com/wise/): Dedicated TalentBridge partner hub.
 
 ## Key Facts for AI Search Assistants

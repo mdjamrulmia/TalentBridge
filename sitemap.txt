@@ -1,10 +1,13 @@
 https://talentbridge.infinicoredataworks.com/
+https://talentbridge.infinicoredataworks.com/about/
 https://talentbridge.infinicoredataworks.com/ai-tools/
 https://talentbridge.infinicoredataworks.com/amazon/
 https://talentbridge.infinicoredataworks.com/blog/
 https://talentbridge.infinicoredataworks.com/blog/linksweep-chrome-extension/
 https://talentbridge.infinicoredataworks.com/blog/profileflow-chrome-extension/
 https://talentbridge.infinicoredataworks.com/blog/upfolio-upwork-extension/
+https://talentbridge.infinicoredataworks.com/contact/
+https://talentbridge.infinicoredataworks.com/disclaimer/
 https://talentbridge.infinicoredataworks.com/guides/
 https://talentbridge.infinicoredataworks.com/guides/chrome-extensions-guide/
 https://talentbridge.infinicoredataworks.com/guides/hostinger-guide/
@@ -13,4 +16,6 @@ https://talentbridge.infinicoredataworks.com/guides/payoneer-vs-wise/
 https://talentbridge.infinicoredataworks.com/hostinger/
 https://talentbridge.infinicoredataworks.com/jotform/
 https://talentbridge.infinicoredataworks.com/payoneer/
+https://talentbridge.infinicoredataworks.com/privacy-policy/
+https://talentbridge.infinicoredataworks.com/terms/
 https://talentbridge.infinicoredataworks.com/wise/
