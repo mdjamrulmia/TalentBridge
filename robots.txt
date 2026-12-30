@@ -84,3 +84,4 @@ Allow: /
 
 Sitemap: https://talentbridge.infinicoredataworks.com/sitemap.xml
 Sitemap: https://talentbridge.infinicoredataworks.com/sitemap.txt
+Sitemap: https://talentbridge.infinicoredataworks.com/image-sitemap.xml
