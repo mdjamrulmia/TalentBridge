@@ -102,4 +102,30 @@
       <image:caption>Bulk remove old Sign in with Google third-party connections safely with a Safe-List.</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://talentbridge.infinicoredataworks.com/guides/payoneer-vs-wise/</loc>
+    <image:image>
+      <image:loc>https://talentbridge.infinicoredataworks.com/assets/payoneer-global-remote-salary-payouts.webp</image:loc>
+      <image:title>Payoneer Global Remote Salary Payouts 2026 Review</image:title>
+      <image:caption>Payoneer 2026 fees, $29.95 waiver threshold, and marketplace payouts reviewed by TalentBridge Global Remote Jobs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://talentbridge.infinicoredataworks.com/assets/wise-multi-currency-remote-transfers.webp</image:loc>
+      <image:title>Wise Multi-Currency Remote Transfers 2026 Review</image:title>
+      <image:caption>Wise mid-market exchange rates and transparent conversion fees for global remote workers.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://talentbridge.infinicoredataworks.com/guides/hostinger-guide/</loc>
+    <image:image>
+      <image:loc>https://talentbridge.infinicoredataworks.com/assets/hostinger-cloud-litespeed-nvme-hosting.webp</image:loc>
+      <image:title>Hostinger LiteSpeed NVMe Web and Cloud Hosting 2026 Review</image:title>
+      <image:caption>High-speed Hostinger LiteSpeed Web Server and NVMe SSD Cloud Hosting architecture reviewed with up to 88% off.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://talentbridge.infinicoredataworks.com/assets/ai-web-tools-remote-developer-stack.webp</image:loc>
+      <image:title>Hostinger KVM VPS, Managed OpenClaw Docker and Horizons AI Stack</image:title>
+      <image:caption>AMD EPYC KVM VPS, n8n Docker automation, and Horizons AI web app hosting reviewed for developers.</image:caption>
+    </image:image>
+  </url>
 </urlset>
