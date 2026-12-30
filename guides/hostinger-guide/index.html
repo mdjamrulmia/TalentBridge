@@ -200,7 +200,7 @@
     .topbar-inner { max-width: 1120px; margin: 0 auto; padding: 11px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
     .brand { display: inline-flex; align-items: center; gap: 9px; color: #fff; text-decoration: none; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 16px; }
     .brand img { background: #fff; border-radius: 7px; padding: 2px; object-fit: contain; }
-    nav { display: flex; flex-wrap: wrap; gap: 6px; }
+    .topbar nav { display: flex; flex-wrap: wrap; gap: 6px; }
     .nav-link { color: #D1FAE5; text-decoration: none; font-size: 13px; font-weight: 600; padding: 6px 11px; border-radius: 8px; }
     .nav-link:hover, .nav-link.active { background: #fff; color: var(--dark); }
 
@@ -224,14 +224,19 @@
     .author-strip strong { display: block; font-size: 14.5px; color: var(--dark); }
     .author-strip span { font-size: 12.8px; color: var(--muted); }
 
-    .toc-box { background: linear-gradient(180deg, #F4FBF7 0%, #FFFFFF 100%); border: 1.5px solid #B7DFCF; border-left: 5px solid #064E3B; border-radius: 14px; padding: 20px 24px; margin: 0 0 28px; box-shadow: 0 4px 14px rgba(6,78,59,.05); }
-    .toc-title { display: flex; align-items: center; justify-content: space-between; margin: 0 0 12px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15px; font-weight: 800; color: var(--dark); letter-spacing: -.01em; }
-    .toc-title span { font-size: 12px; font-weight: 600; color: var(--muted); }
-    .toc-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 18px; }
+    /* Collapsible Top-Header Table of Contents (Left-Aligned Sequential List) */
+    .toc-box { display: block; background: #FFFFFF; border: 1.5px solid #B7DFCF; border-left: 5px solid #064E3B; border-radius: 14px; margin: 0 0 28px; box-shadow: 0 4px 14px rgba(6,78,59,.06); overflow: hidden; }
+    .toc-summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 15px 20px; background: #EAF7F1; border-bottom: 1px solid #CBE5D9; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15.5px; font-weight: 800; color: #064E3B; user-select: none; }
+    .toc-summary::-webkit-details-marker { display: none; }
+    .toc-box:not([open]) .toc-summary { border-bottom: none; }
+    .toc-toggle-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: #065F46; background: #FFFFFF; border: 1px solid #A7F3D0; padding: 4px 11px; border-radius: 999px; }
+    .toc-chevron { display: inline-block; transition: transform .2s ease; font-size: 11px; }
+    .toc-box[open] .toc-chevron { transform: rotate(180deg); }
+    .toc-list { list-style: none; margin: 0; padding: 12px 16px 14px; display: flex; flex-direction: column; gap: 4px; }
     .toc-list li { margin: 0; }
-    .toc-list a { display: flex; align-items: center; gap: 9px; font-size: 13.5px; font-weight: 600; color: #065F46; text-decoration: none; padding: 6px 10px; border-radius: 8px; transition: background .15s ease; }
-    .toc-list a:hover { background: #E3F2EC; color: #064E3B; }
-    .toc-num { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 24px; border-radius: 6px; background: #DFF2EA; color: #064E3B; font-size: 11.5px; font-weight: 800; }
+    .toc-list a { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #065F46; text-decoration: none; padding: 7px 10px; border-radius: 8px; transition: background .15s ease, color .15s ease; }
+    .toc-list a:hover { background: #ECFDF5; color: #064E3B; }
+    .toc-num { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 24px; border-radius: 6px; background: #DFF2EA; color: #064E3B; font-size: 11.5px; font-weight: 800; flex-shrink: 0; }
 
     .verdict-box { background: linear-gradient(135deg, #1E1348 0%, #3B1D8F 55%, #064E3B 100%); color: #fff; border-radius: 16px; padding: 24px 26px; margin: 22px 0 30px; }
     .verdict-box .v-label { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; background: rgba(255,255,255,.16); color: #FDE68A; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px; }
@@ -322,10 +327,11 @@
 
     /* Visual Thumbnail Related Blog Cards */
     .related-heading { margin: 34px 0 14px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 21px; color: var(--dark); }
-    .related-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 16px; margin-top: 10px; }
+    .related-links { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 10px; }
+    @media (max-width: 640px) { .related-links { grid-template-columns: 1fr; } }
     .related-card { display: flex; flex-direction: column; overflow: hidden; border-radius: 14px; background: #fff; border: 1px solid var(--border); text-decoration: none; box-shadow: 0 4px 12px rgba(6,78,59,.05); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
     .related-card:hover { transform: translateY(-3px); border-color: var(--purple); box-shadow: 0 10px 24px rgba(103,61,230,.12); }
-    .related-thumb { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-bottom: 1px solid var(--border); }
+    .related-thumb { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; border-bottom: 1px solid var(--border); }
     .related-body { padding: 14px 15px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
     .related-tag { align-self: flex-start; font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; color: #065F46; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 2px 8px; border-radius: 999px; }
     .related-card strong { display: block; color: var(--dark); font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14.5px; line-height: 1.32; }
@@ -378,8 +384,11 @@
         </div>
       </div>
 
-      <nav class="toc-box" aria-label="Table of Contents">
-        <div class="toc-title">Table of Contents <span>9 Sections &middot; Click to Jump</span></div>
+      <details class="toc-box" open>
+        <summary class="toc-summary">
+          <span>Table of Contents</span>
+          <span class="toc-toggle-pill">9 Sections <span class="toc-chevron">&#9660;</span></span>
+        </summary>
         <ol class="toc-list">
           <li><a href="#verdict"><span class="toc-num">01</span> 60-Second Executive Verdict</a></li>
           <li><a href="#litespeed-nvme"><span class="toc-num">02</span> LiteSpeed, NVMe &amp; hPanel Speed</a></li>
@@ -391,7 +400,7 @@
           <li><a href="#launch-checklist"><span class="toc-num">08</span> 5-Step Sub-Second Launch Checklist</a></li>
           <li><a href="#faq"><span class="toc-num">09</span> Frequently Asked Questions (8)</a></li>
         </ol>
-      </nav>
+      </details>
 
       <section id="verdict" class="verdict-box" aria-label="60-second executive verdict">
         <span class="v-label">60-Second Executive Verdict (2026)</span>
