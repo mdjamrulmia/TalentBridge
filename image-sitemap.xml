@@ -128,4 +128,17 @@
       <image:caption>AMD EPYC KVM VPS, n8n Docker automation, and Horizons AI web app hosting reviewed for developers.</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://talentbridge.infinicoredataworks.com/guides/jotform-guide/</loc>
+    <image:image>
+      <image:loc>https://talentbridge.infinicoredataworks.com/assets/jotform-ai-agents-workflows-automation.webp</image:loc>
+      <image:title>Jotform Review 2026 — AI Agents, Smart Forms, e-Sign and Workflow Automation</image:title>
+      <image:caption>All 34 official Jotform partner tools including AI Agents, PDF Editor, Sign, Tables, and Workflows reviewed by TalentBridge Global Remote Jobs.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://talentbridge.infinicoredataworks.com/assets/ai-web-tools-remote-developer-stack.webp</image:loc>
+      <image:title>Jotform AI Agents for WordPress, Shopify, Instagram and ChatGPT</image:title>
+      <image:caption>Deploy conversational Jotform AI Agents across WordPress, Shopify stores, and Instagram DMs.</image:caption>
+    </image:image>
+  </url>
 </urlset>
