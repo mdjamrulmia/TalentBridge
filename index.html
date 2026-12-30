@@ -3549,7 +3549,7 @@
             Verified platforms with official logos and direct partner links for global remote engineers, Upwork freelancers, AI builders, and digital creators.
           </p>
           <figure class="partner-hero-figure" style="margin:12px 0 0;">
-            <img src="assets/ai-web-tools-remote-developer-stack.webp" width="1120" height="630" alt="AI and Web Tools Stack for Global Remote Developers — UpFolio, WPWorld, Monica AI, VideoGen, Firecrawl" title="AI & Web Tools for Global Remote Developers" loading="lazy" />
+            <img src="assets/ai-web-tools-remote-developer-stack.webp" width="1120" height="630" alt="AI and Web Tools Stack for Global Remote Developers — UpFolio, WPWorld, Monica AI, VideoGen, Firecrawl" title="AI & Web Tools for Global Remote Developers" loading="eager" decoding="sync" fetchpriority="high" />
             <figcaption>Curated AI assistants, cloud hosting, web data APIs, and free Chrome extensions on TalentBridge Global Remote Jobs.</figcaption>
           </figure>
         </div>
@@ -3624,7 +3624,7 @@
 
       const bannerHtml = t.banner ? `
         <figure class="partner-hero-figure">
-          <img src="${t.banner}" width="1120" height="630" alt="${escapeHtml(t.bannerAlt)}" title="${escapeHtml(p.headline)}" loading="lazy" />
+          <img src="${t.banner}" width="1120" height="630" alt="${escapeHtml(t.bannerAlt)}" title="${escapeHtml(p.headline)}" loading="eager" decoding="sync" fetchpriority="high" />
           <figcaption>${escapeHtml(t.bannerCap)}</figcaption>
         </figure>` : "";
 
