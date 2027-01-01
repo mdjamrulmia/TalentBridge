@@ -38,7 +38,11 @@ function renderReviewBlog(cfg) {
           width: 1200,
           height: 675,
           caption: cfg.bannerCaption,
-          creditText: 'TalentBridge Global Remote Jobs'
+          creditText: 'TalentBridge Global Remote Jobs',
+          copyrightNotice: '© 2026–2027 TalentBridge Global Remote Jobs — InfiniCore DataWorks',
+          license: `${baseUrl}/terms/`,
+          acquireLicensePage: `${baseUrl}/contact/`,
+          creator: { '@type': 'Organization', name: 'TalentBridge Global Remote Jobs' }
         },
         datePublished: '2026-12-30',
         dateModified: '2026-12-30',
